@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\yaml-cpp\\bin-int\\Debug-windows-x86_64\\yaml-cpp\\emitfromevents.obj",
+            "outputs": [
+                "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\yaml-cpp\\bin-int\\Debug-windows-x86_64\\yaml-cpp\\emitfromevents.h.obj.dt.module.json",
+                "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\yaml-cpp\\bin-int\\Debug-windows-x86_64\\yaml-cpp\\emitfromevents.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
